@@ -1,0 +1,214 @@
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+} */
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #ffffff;
+ background: #7F7FD5;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Center the app */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Todo Card */
+.todo {
+  background-color:#415E72;
+  padding: 25px 30px;
+  border-radius: 12px;
+  width: 420px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.todo h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.todo h3 {
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+/* Input */
+.todo input {
+  width: 75%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  font-size: 1rem;
+  margin-right: 8px;
+}
+
+/* Buttons */
+button {
+  border-radius: 6px;
+  border: none;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+/* Add Button */
+.todo > button {
+  background-color: #646cff;
+  color: white;
+}
+
+.todo > button:hover {
+  background-color: #535bf2;
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: #3a3a3a;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+li span {
+  flex: 1;
+  font-size: 0.95rem;
+}
+
+/* Action Buttons */
+li button {
+  background-color: #444;
+  color: white;
+}
+
+li button:hover {
+  background-color: #646cff;
+}
+
+/* Mark Done All */
+.todo > button:last-child {
+  width: 100%;
+  margin-top: 10px;
+  background-color: #22c55e;
+}
+
+.todo > button:last-child:hover {
+  background-color: #16a34a;
+}
+
+/* Light Mode */
+@media (prefers-color-scheme: light) {
+  :root {
+    background-color: #f3f4f6;
+    color: #213547;
+  }
+
+  .todo {
+    background-color: #ffffff;
+  }
+
+  li {
+    background-color: #f1f5f9;
+  }
+
+  li button {
+    background-color: #e5e7eb;
+    color: #111;
+  }
+}
